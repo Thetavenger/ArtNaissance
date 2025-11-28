@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!DOCTYPE html>  
 <html lang="id">
 <head>
     <meta charset="UTF-8">
@@ -27,7 +27,7 @@
         <p>Platform eksplorasi seni, sejarah, dan karya lukisan terkenal dari seluruh dunia.</p>
 
         <div class="search-bar">
-            <input type="text" placeholder="Cari lukisan atau pelukis...">
+            <input type="text" id="homeSearch" placeholder="Cari lukisan atau pelukis...">
             <button>Cari</button>
         </div>
     </div>
@@ -38,83 +38,282 @@
     <!-- BAGIAN UTAMA -->
     <main>
 
-        <!-- SECTION: Kategori / Aliran Seni -->
-        <section id="kategori">
-            <h2>Kategori Aliran Seni</h2>
-            <div class="kategori-list">
-                <article class="kategori-item">Renaissance</article>
-                <article class="kategori-item">Baroque</article>
-                <article class="kategori-item">Impresionisme</article>
-                <article class="kategori-item">Modern Art</article>
-            </div>
-        </section>
-
         <!-- SECTION: Highlight Lukisan Populer -->
         <section id="highlight">
-            <h2>Lukisan Populer</h2>
+            <h2 style="text-align: center;">Lukisan Populer</h2>
             <div class="highlight-grid">
+                <div class="slider-container">
+                <button class="slider-btn left">❮</button>
+                
+                <div class="slider" id="popularSlider">
 
-                <article class="card">
-                    <img src="Images/monalisa.jpeg" alt="Mona Lisa">
-                    <h3>Mona Lisa</h3>
-                    <p>Leonardo da Vinci</p>
-                </article>
+            <article class="card">
+                <a href="detail/monalisa.html"><img src="Images/monalisa.jpeg" alt="Mona Lisa">
+                <h3>Mona Lisa</h3>
+                <p>Leonardo da Vinci</p></a>
+            </article>
 
-                <article class="card">
-                    <img src="Images/starry night.jpeg" alt="Starry Night">
-                    <h3>Starry Night</h3>
-                    <p>Vincent van Gogh</p>
-                </article>
+            <article class="card">
+                <a href="detail/starrynight.html"><img src="Images/starry night.jpeg" alt="Starry Night">
+                <h3>Starry Night</h3>
+                <p>Vincent van Gogh</p></a>
+            </article>
 
-                <article class="card">
-                    <img src="Images/water lilies.jpeg" alt="Water Lilies">
-                    <h3>Water Lilies</h3>
-                    <p>Claude Monet</p>
-                </article>
+            <article class="card">
+                <a href="detail/waterlilies.html"><img src="Images/water lilies.jpeg" alt="Water Lilies">
+                <h3>Water Lilies</h3>
+                <p>Claude Monet</p></a>
+            </article>
 
+            <article class="card">
+                <a href="detail/the scream.html"><img src="Images/The_Scream.jpg" alt="The Scream">
+                    <h3>The Scream</h3>
+                    <p>Edvard Munch</p></a>
+            </article>
+
+            <article class="card">
+                <a href="detail/guernica.html"><img src="Images/guernica.jpg" alt="Guernica">
+                    <h3>Guernica</h3>
+                    <p>Pablo Picasso</p></a>
+            </article>
+
+            <article class="card">
+                <a href="detail/persistence.html"><img src="Images/The_Persistence_of_Memory.jpg" alt="The Persistence of Memory">
+                    <h3>The Persistence of Memory</h3>
+                    <p>Salvador Dalí</p></a>
+            </article>
+
+            <article class="card">
+                <a href="detail/adam.html"><img src="Images/creation-of-adam-hands-detail.jpg" alt="The Creation of Adam">
+                    <h3>The Creation of Adam</h3>
+                    <p>Michelangelo</p></a>
+            </article>
+
+            <article class="card">
+                <a href="detail/girlearring.html"><img src="Images/Girl with earl pearring.jpg" alt="Girl with a Pearl Earring">
+                    <h3>Girl with a Pearl Earring</h3>
+                    <p>Johannes Vermeer</p></a>
+            </article>
+
+            <article class="card">
+            <a href="detail/americangothic.html"> <img src="Images/american gothic.jpg" alt="American Gothic">
+                    <h3>American Gothic</h3>
+                    <p>Grant Wood</p></a>
+            </article>
+
+            <article class="card">
+                <a href="nightwatch.html"><img src="Images/the night watch.jpg" alt="Night Watch">
+                    <h3>Night Watch</h3>
+                    <p>Rembrandt</p></a>
+            </article>
+
+            <article class="card">
+                <a href="detail/sunrise.html"><img src="Images/impression sunrise .jpg" alt="Impression, Sunrise">
+                    <h3>Impression, Sunrise</h3>
+                    <p>Claude Monet</p></a>
+            </article>
+
+            <article class="card">
+                <a href="detail/sunflowers.html"><img src="Images/Sunflowers.jpg" alt="Sunflowers">
+                    <h3>Sunflowers</h3>
+                    <p>Vincent van Gogh</p></a>
+            </article>
+
+            <article class="card">
+                <a href="detail/thelastsupper"><img src="Images/thelastsupper.jpeg" alt="The Last Supper">
+                    <h3>The Last Supper</h3>
+                    <p>Leonardo da Vinci</p></a>
+            </article>
             </div>
-        </section>
-
-        <!-- SECTION: Daftar Pelukis -->
-       <section id="pelukis-terkenal">
-    <h2>Pelukis Terkenal</h2>
-
-    <div class="artist-list">
-
-        <article class="artist-card">
-            <img src="Images/davinci.jpeg" alt="Leonardo da Vinci">
-            <div class="artist-content">
-                <h3>Leonardo da Vinci</h3>
-                <p>Pelukis Renaissance terkemuka dengan karya ikonik seperti Mona Lisa.</p>
+            <button class="slider-btn right">❯</button>
             </div>
-        </article>
+            </section>
 
-        <article class="artist-card">
-            <img src="Images/van gogh.jpeg" alt="Vincent van Gogh">
-            <div class="artist-content">
-                <h3>Vincent van Gogh</h3>
-                <p>Pelukis Pasca-Impresionis dengan gaya ekspresif dan warna yang kuat.</p>
-            </div>
-        </article>
+            <!-- SECTION: Daftar Pelukis -->
+<section id="pelukis-terkenal">
+    <h2 style="text-align: center;">Pelukis Terkenal</h2>
 
-        <article class="artist-card">
-            <img src="Images/claude monet.jpeg" alt="Claude Monet">
-            <div class="artist-content">
-                <h3>Claude Monet</h3>
-                <p>Tokoh utama aliran Impresionisme yang terkenal dengan lukisan Water Lilies.</p>
-            </div>
-        </article>
+    <div class="slider-container artist-slider-container">
+        <button class="slider-btn artist-left">❮</button>
 
+        <div class="slider artist-slider" id="artistSlider">
+            
+            <article class="artist-card">
+                <a href="detail-artist.html/davinci.html">
+                <img src="Images/leonardo da vinci.jpg" alt="Leonardo da Vinci">
+                <div class="artist-content">
+                    <h3>Leonardo da Vinci</h3>
+                    <p>Pelukis Renaissance yang dikenal melalui mahakaryanya seperti Mona Lisa dan The Last Supper.</p>
+                </div></a>
+            </article>
+
+            <article class="artist-card">
+                <a href="detail-artist.html/vangogh.html">
+                <img src="Images/vincent van gogh.jpg" alt="Vincent van Gogh">
+                <div class="artist-content">
+                    <h3>Vincent van Gogh</h3>
+                    <p>Pelukis Pasca-Impresionis dengan ciri goresan dramatis dan warna ekspresif.</p>
+                </div></a>
+            </article>
+
+            <article class="artist-card">
+                <a href="detail-artist.html/claudemonet.html">
+                <img src="Images/claude monet.jpeg" alt="Claude Monet">
+                <div class="artist-content">
+                    <h3>Claude Monet</h3>
+                    <p>Pelopor aliran Impresionisme terkenal dengan seri lukisan Water Lilies.</p>
+                </div></a>
+            </article>
+
+            <article class="artist-card">
+                <a href="detail-artist.html/picasso.html">
+                <img src="Images/pablo picasso.jpg" alt="Pablo Picasso">
+                <div class="artist-content">
+                    <h3>Pablo Picasso</h3>
+                    <p>Pencetus gaya Kubisme dan salah satu pelukis paling berpengaruh abad ke-20.</p>
+                </div></a>
+            </article>
+
+            <article class="artist-card">
+                <a href="detail-artist.html/rembrandt.html">
+                <img src="Images/rembrandt.jpg" alt="Rembrandt">
+                <div class="artist-content">
+                    <h3>Rembrandt</h3>
+                    <p>Pelukis Baroque dengan penggunaan cahaya dramatis dan potret mendalam.</p>
+                </div></a>
+            </article>
+
+            <article class="artist-card">
+                <a href="detail-artist.html/michelangelo.html">
+                <img src="Images/michelangelo.jpg" alt="Michelangelo">
+                <div class="artist-content">
+                    <h3>Michelangelo</h3>
+                    <p>Seniman Renaissance dengan karya monumental seperti The Creation of Adam.</p>
+                </div></a>
+            </article>
+
+            <article class="artist-card">
+                <a href="detail-artist.html/salvador.html">
+                <img src="Images/salvador dali.jpg" alt="Salvador Dali">
+                <div class="artist-content">
+                    <h3>Salvador Dali</h3>
+                    <p>Tokoh Surrealisme dengan karya berimajinasi kuat dan misterius.</p>
+                </div></a>
+            </article>
+
+            <article class="artist-card">
+                <a href="detail-artist.html/edvard.html">
+                <img src="Images/edvard munch.png" alt="Edvard Munch">
+                <div class="artist-content">
+                    <h3>Edvard Munch</h3>
+                    <p>Pelukis ekspresionisme dengan karya ikonik The Scream.</p>
+                </div></a>
+            </article>
+
+            <article class="artist-card">
+                <a href="detail-artist.html/vermeer.html">
+                <img src="Images/johannes vermeer.jpg" alt="Johannes Vermeer">
+                <div class="artist-content">
+                    <h3>Johannes Vermeer</h3>
+                    <p>Pelukis realis Belanda berfokus pada kehidupan rumah sederhana.</p>
+                </div></a>
+            </article>
+
+            <article class="artist-card">
+                <a href="detail-artist.html/grantwood.html">
+                <img src="Images/grant-wood.jpg" alt="Grant Wood">
+                <div class="artist-content">
+                    <h3>Grant Wood</h3>
+                    <p>Pelukis Amerika dengan karya terkenal American Gothic.</p>
+                </div></a>
+            </article>
+        </div>
+        <button class="slider-btn artist-right">❯</button>
     </div>
 </section>
 
+<!-- SECTION: Art Fun Facts -->
+<section id="fun-fact-section">
+    <h2 class="section-title">Art Fun Facts 🎨</h2>
+
+    <div class="funfact-slider-container">
+        <button class="funfact-btn funfact-left">&#10094;</button>
+
+        <div class="funfact-slider" id="funfactSlider">
+
+            <div class="funfact-card">
+                <h3>Mona Lisa Tidak Punya Alis!</h3>
+                <p>Banyak sejarawan percaya bahwa alis Mona Lisa memudar seiring waktu atau tidak selesai dilukis.</p>
+            </div>
+
+            <div class="funfact-card">
+                <h3>Van Gogh Hanya Menjual 1 Lukisan</h3>
+                <p>Selama hidupnya, Vincent van Gogh menjual hanya satu lukisan, yaitu *The Red Vineyard*.</p>
+            </div>
+
+            <div class="funfact-card">
+                <h3>Picasso Punya 75.000 Karya</h3>
+                <p>Dia produktif sepanjang hidupnya, total karya mencapai lebih dari 75.000!</p>
+            </div>
+
+            <div class="funfact-card">
+                <h3>The Scream Terinspirasi Matahari Terbenam</h3>
+                <p>Edvard Munch melihat langit merah darah akibat letusan Krakatau tahun 1883.</p>
+            </div>
+
+            <div class="funfact-card">
+                <h3>Patung David Pernah Diserang</h3>
+                <p>Pada tahun 1991, seseorang memukul jari kaki patung David hingga patah!</p>
+            </div>
+
+        </div>
+
+        <button class="funfact-btn funfact-right">&#10095;</button>
+    </div>
+</section>
 
     </main>
 
-    <!-- BAGIAN FOOTER -->
-    <footer>
-        <p>© 2025 ArtNaissance. Semua hak dilindungi.</p>
-    </footer>
+    <footer class="site-footer">
+    <div class="footer-container">
+
+        <!-- Logo -->
+        <div class="footer-section">
+            <h3 class="footer-logo">ArtNaissance</h3>
+            <p class="footer-sub">Explore the world of art & painters</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+
+        <!-- Explore -->
+        <div class="footer-section">
+            <h4>Explore</h4>
+            <a href="index.html">Beranda</a>
+            <a href="galeri.html">Galeri</a>
+            <a href="pelukis.html">Pelukis</a>
+            <a href="tentang.html">Tentang</a>
+        </div>
+
+        <!-- Support -->
+        <div class="footer-section">
+            <h4>Support</h4>
+            <a href="#">FAQ</a>
+            <a href="#">Kontak</a>
+            <a href="#">Kebijakan Privasi</a>
+        </div>
+
+
+
+    </div>
+<br>
+    <p class="copyright">© 2025 ArtNaissance. All Rights Reserved.</p>
+</footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
