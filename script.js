@@ -1,7 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-    /* ─────────────────────────────
-       SEARCH GALERI (galeri.html)
-    ───────────────────────────── */
+    /* SEARCH GALERI */
     const gallerySearch = document.getElementById("searchInput");
     const galleryCards = document.querySelectorAll("#galleryContainer .card");
 
@@ -14,14 +12,12 @@ document.addEventListener("DOMContentLoaded", () => {
                 const artist = card.querySelector("p")?.textContent.toLowerCase() || "";
 
                 const match = title.includes(keyword) || artist.includes(keyword);
-                card.style.display = match ? "" : "none"; // "" = kembali ke display asal (grid/flex)
+                card.style.display = match ? "" : "none"; 
             });
         });
     }
 
-    /* 
-       SEARCH PELUKIS (pelukis.html)
-    */
+    /* SEARCH PELUKIS  */
     const artistSearch = document.getElementById("artistSearch");
     const artistCards = document.querySelectorAll(".artist-card");
     const noArtistResult = document.getElementById("noArtistResult");
@@ -48,9 +44,7 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    /* ─────────────────────────────
-       SEARCH BERANDA (index.html)
-    ───────────────────────────── */
+    /* SEARCH BERANDA*/
     const homeSearch = document.getElementById("homeSearch");
     const homeItems = document.querySelectorAll(
         "#highlight .card, #pelukis-terkenal .artist-card"
@@ -61,7 +55,6 @@ document.addEventListener("DOMContentLoaded", () => {
             const keyword = homeSearch.value.toLowerCase();
 
             homeItems.forEach(item => {
-                // Untuk amannya, cek semua teks di dalam card
                 const text = item.textContent.toLowerCase();
                 const match = text.includes(keyword);
 
@@ -70,13 +63,13 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 });
-
+// Slider Popular Section // 
 const slider = document.getElementById("popularSlider");
 const btnLeft = document.querySelector(".slider-btn.left");
 const btnRight = document.querySelector(".slider-btn.right");
 
 let position = 0;
-const cardWidth = 375; // sesuaikan dengan min-width + gap
+const cardWidth = 375; 
 const maxPosition = -(slider.children.length - 3) * cardWidth;
 
 btnRight.addEventListener("click", () => {
@@ -91,14 +84,12 @@ btnLeft.addEventListener("click", () => {
     slider.style.transform = `translateX(${position}px)`;
 });
 
-// =========================
-// Slider Artist Section
-// =========================
+// Slider Artist Section //
 const artistSlider = document.getElementById("artistSlider");
 const artistBtnLeft = document.querySelector(".artist-left");
 const artistBtnRight = document.querySelector(".artist-right");
 
-// Jumlah card yang muncul per slide
+// Jumlah card yang muncul per slide //
 const artistCardWidth = 390; 
 
 artistBtnLeft.addEventListener("click", () => {
@@ -109,7 +100,7 @@ artistBtnRight.addEventListener("click", () => {
     artistSlider.scrollLeft += artistCardWidth;
 });
 
-// Auto slider effect
+// Auto slider effect //
 let autoArtistSlide = setInterval(() => {
     artistSlider.scrollLeft += artistCardWidth;
     if (artistSlider.scrollLeft + artistSlider.clientWidth >= artistSlider.scrollWidth) {
@@ -117,9 +108,8 @@ let autoArtistSlide = setInterval(() => {
     }
 }, 4000);
 
-// ========================
-// Fun Fact Single Slider
-// ========================
+// Fun Fact Single Slider // 
+
 const funfactSlider = document.getElementById("funfactSlider");
 const funfactSlideCards = document.querySelectorAll(".funfact-card");
 const funfactBtnLeft = document.querySelector(".funfact-left");
